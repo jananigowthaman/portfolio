@@ -1,16 +1,56 @@
-# React + Vite
+# Janani Gowthaman — Full Stack Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive, and animation-driven developer portfolio built with **React**, **Vite**, **Tailwind CSS**, **GSAP**, and **Lenis**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **Framework:** React 19 + Vite 8
+- **Styling:** Tailwind CSS v4
+- **Animations:** GSAP (`ScrollTrigger`) + Lenis Smooth Scroll
+- **Icons & Fonts:** Lucide React, Devicon SVGs, Google Fonts (`Archivo` & `Montserrat`)
+- **Linting:** Oxlint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Preloader & Custom Cursor:** Diagonal split-curtain intro and desktop hover cursor effects.
+- **Kinetic Hero Section:** Interactive outlined/filled typography, floating geometric shapes, tech logos, and direct PDF resume download.
+- **Motion Ribbon & Lightbox:** Scroll-linked marquee words with an interactive preview modal.
+- **Horizontal Work Showcase:** Pinned GSAP horizontal scroll on desktop with detailed project case-study modals.
+- **AI Tools Spotlight:** Interactive hover/click showcase of AI-assisted development tools.
+- **Animated About & Education:** Scroll-triggered text reveals, counting stats, and editorial timeline rows.
+- **WhatsApp Contact Modal:** Quick-copy email and direct WhatsApp message integration.
+
+---
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Run linter
+npm run lint
+
+# Build for production
+npm run build
+```
+
+---
+
+## Deployment
+
+Configured for zero-config deployment on **Vercel** (`Framework: Vite`, `Build Command: npm run build`, `Output Directory: dist`).
+
+---
+
+## Contact
+
+- **Email:** jananigowthaman025@gmail.com
+- **Location:** Namakkal, Tamil Nadu, India
