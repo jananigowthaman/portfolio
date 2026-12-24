@@ -4,11 +4,12 @@ import { PROFILE } from '../data/portfolio';
 import { GithubIcon, LinkedinIcon } from './TechIcon';
 
 const NAV_LINKS = [
-  { label: 'Work', href: '#work' },
-  { label: 'Services', href: '#services' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Stack', href: '#stack' },
-  { label: 'About', href: '#about' },
-  { label: 'Education', href: '#experience' },
+  { label: 'Projects', href: '#work' },
+  { label: 'AI Tools', href: '#ai-tools' },
+  { label: 'About Me', href: '#about' },
+  { label: 'Education', href: '#education' },
 ];
 
 export default function Navbar({ onOpenContact }) {
@@ -33,7 +34,7 @@ export default function Navbar({ onOpenContact }) {
         <a
           href="#top"
           data-cursor-hover="true"
-          className="flex items-baseline gap-1.5 font-display text-2xl md:text-3xl font-black tracking-[0.03em] text-ink"
+          className="flex shrink-0 whitespace-nowrap items-baseline gap-1.5 font-display text-2xl md:text-3xl font-black tracking-[0.03em] text-ink"
         >
           <span>{PROFILE.initials}</span>
           <span className="text-accent">.</span>
@@ -42,13 +43,13 @@ export default function Navbar({ onOpenContact }) {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 xl:gap-6 lg:flex" aria-label="Primary">
           {NAV_LINKS.map((item) => (
             <a
               key={item.href}
               href={item.href}
               data-cursor-hover="true"
-              className="text-xs font-bold uppercase tracking-[0.16em] text-ink/80 hover:text-ink transition-colors"
+              className="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] xl:tracking-[0.16em] text-ink/80 hover:text-ink transition-colors"
             >
               {item.label}
             </a>
@@ -83,9 +84,9 @@ export default function Navbar({ onOpenContact }) {
             type="button"
             onClick={onOpenContact}
             data-cursor-hover="true"
-            className="rounded-full bg-ink px-5 py-2.5 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-paper transition-transform hover:scale-105"
+            className="whitespace-nowrap rounded-full bg-ink px-5 py-2.5 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-paper transition-transform hover:scale-105"
           >
-            Hire Me
+            Let&apos;s Connect
           </button>
         </nav>
 
@@ -127,7 +128,7 @@ export default function Navbar({ onOpenContact }) {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-ink"
+                className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-ink transition-colors hover:text-accent"
               >
                 {item.label}
               </a>
@@ -138,9 +139,9 @@ export default function Navbar({ onOpenContact }) {
                 setMenuOpen(false);
                 onOpenContact();
               }}
-              className="mt-2 w-full rounded-md bg-ink py-3 text-xs font-bold uppercase tracking-[0.18em] text-paper"
+              className="w-fit text-left font-display text-2xl font-bold uppercase tracking-[0.04em] text-ink transition-colors hover:text-accent"
             >
-              Start a Project
+              Let&apos;s Connect
             </button>
           </nav>
         </div>

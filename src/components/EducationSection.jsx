@@ -40,7 +40,7 @@ export default function EducationSection() {
 
   return (
     <section
-      id="experience"
+      id="education"
       ref={sectionRef}
       className="scroll-mt-24 bg-paper text-ink py-24 md:py-32 border-t border-ink-15 overflow-hidden"
     >
