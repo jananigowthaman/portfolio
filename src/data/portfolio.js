@@ -113,6 +113,7 @@ export const PROJECTS = [
       'Authentication & Workspace Settings',
     ],
     image: '/projects/reachmail.jpg',
+    github: 'https://github.com/jananigowthaman/reachmail',
     year: '2025',
   },
   {
@@ -175,6 +176,7 @@ export const PROJECTS = [
       'Responsive Mobile-First Layout',
     ],
     image: '/projects/portfolio.jpg',
+    github: 'https://github.com/jananigowthaman/portfolio',
     year: '2025',
   },
 ];

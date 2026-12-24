@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { CheckCircle2, ChevronLeft, ChevronRight, Layers, X } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ChevronLeft, ChevronRight, Layers, X } from 'lucide-react';
 import { PROJECTS } from '../data/portfolio';
+import { GithubIcon } from './TechIcon';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -122,12 +123,29 @@ export default function WorkShowcase({ onOpenContact }) {
                   ))}
                 </div>
 
-                <h3
-                  onClick={() => setSelectedIndex(idx)}
-                  className="mt-4 cursor-pointer font-display text-2xl lg:text-3xl font-medium tracking-[0.02em] text-ink transition-colors hover:text-accent"
-                >
-                  {project.title}
-                </h3>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                  <h3
+                    onClick={() => setSelectedIndex(idx)}
+                    className="cursor-pointer font-display text-2xl lg:text-3xl font-medium tracking-[0.02em] text-ink transition-colors hover:text-accent"
+                  >
+                    {project.title}
+                  </h3>
+
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-cursor-hover="true"
+                      aria-label={`${project.title} GitHub repository`}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-ink-15 bg-ink/[0.03] px-3 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.14em] text-ink/80 transition-colors hover:border-accent hover:text-accent"
+                    >
+                      <GithubIcon size={13} />
+                      <span>GitHub</span>
+                      <ArrowUpRight size={12} />
+                    </a>
+                  )}
+                </div>
 
                 <div className="mt-2.5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                   <p className="max-w-sm text-sm leading-relaxed text-muted">{project.blurb}</p>
@@ -237,6 +255,22 @@ export default function WorkShowcase({ onOpenContact }) {
                         </span>
                       ))}
                     </div>
+
+                    {selectedProject.github && (
+                      <div className="mt-6 flex flex-wrap items-center gap-3">
+                        <a
+                          href={selectedProject.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          data-cursor-hover="true"
+                          className="cta !py-2.5 !text-xs"
+                        >
+                          <GithubIcon size={15} />
+                          <span>View on GitHub</span>
+                          <ArrowUpRight size={14} />
+                        </a>
+                      </div>
+                    )}
                   </div>
                 </div>
 
