@@ -7,7 +7,7 @@ export const PROFILE = {
   email: 'jananigowthaman025@gmail.com',
   phone: '+91 9790316016',
   phoneHref: 'tel:+919790316016',
-  linkedin: 'https://www.linkedin.com/in/janani-gowthaman',
+  linkedin: 'https://www.linkedin.com/in/jananigowthaman',
   github: 'https://github.com/jananigowthaman',
   experienceYears: '2+',
   summary:
